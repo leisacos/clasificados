@@ -12,6 +12,12 @@ The daily sync adds a block for every new Reel (see `docs/daily-sync.md`, sectio
 
 ---
 
+## 2026-12-07 · Hollywood Beach, Florida · Instagram Reel (media id 18112524773353841)
+- Story: none yet
+- YouTube ID: (not posted)
+- From Leiser's text-free version of the US-trip Reel (24 s). Brand title "Hollywood Beach" with "FLORIDA · DECEMBER 2026", place labels "Hollywood" and "Downtown Hollywood" at the original times, Follow end card. Music: Icelandic Highway (Suno); the clip was silent. Caption without emojis, at Leiser's request. Hosted at /social/hollywood-beach-florida.mp4.
+- Same batch, ready but not posted yet: Miami, New Orleans, Atlanta, Buenos Aires (branded versions in the session scratchpad). Helen, Georgia is waiting for a text-free version.
+
 ## 2026-11-13 · Museum of the Future, Dubai · Instagram Reel (media id 18111640613196242) + TikTok (video 7707780589457278982, same file; no YouTube mention)
 - Story: /posts/dubai-fountain-show/ (no Museum of the Future section yet)
 - YouTube ID: (not posted)
