@@ -12,6 +12,11 @@ The daily sync adds a block for every new Reel (see `docs/daily-sync.md`, sectio
 
 ---
 
+## 2026-12-10 · New Orleans, Louisiana (Instagram Reel)
+- File: /social/new-orleans-louisiana.mp4 (22.8 s, branded from Leiser's text-free cut: "New Orleans" title, 9 place labels, Follow end card, Icelandic Highway music, -14 LUFS)
+- Instagram: 18119862653034499
+- Caption: "New Orleans after dark" (no emojis)
+
 ## 2026-12-07 · Hollywood Beach, Florida · Instagram Reel (media id 18112524773353841)
 - Story: none yet
 - YouTube ID: (not posted)
