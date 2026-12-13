@@ -12,6 +12,11 @@ The daily sync adds a block for every new Reel (see `docs/daily-sync.md`, sectio
 
 ---
 
+## 2026-12-13 · Okaloosa Island sunrise, Fort Walton Beach (Instagram Reel)
+- File: /social/okaloosa-island-sunrise-ig.mp4 (31.4 s; Leiser's own edit with title + "Okaloosa Island Pier" label; was silent, Icelandic Highway added at -14 LUFS)
+- Instagram: 18148184509609118
+- Note: the original export (H.264 level 5.0, 29.97 fps, ~11 Mbps) was rejected by Instagram (container ERROR); re-encoding to High@4.0, 30 fps, ~6 Mbps fixed it.
+
 ## 2026-12-10 · New Orleans, Louisiana (Instagram Reel)
 - File: /social/new-orleans-louisiana.mp4 (22.8 s, branded from Leiser's text-free cut: "New Orleans" title, 9 place labels, Follow end card, Icelandic Highway music, -14 LUFS)
 - Instagram: 18119862653034499
